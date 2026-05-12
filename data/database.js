@@ -1,7 +1,6 @@
 let categorias = [
-    { id: 1, nome: 'Bolos Caseiros' },
-    { id: 2, nome: 'Docinhos' },
-    { id: 3, nome: 'Bebidas' },
+    { id: 1, nome: 'Doces' },
+     { id: 2, nome: 'Bolos' },
 ];
 
 
@@ -9,18 +8,18 @@ let produtos = [
     {
         id: 1,
         categoriaId: 1,
-        nome: 'Bolo de Cenoura',
-        descricao: 'Bolo fofinho de cenoura com cobertura de chocolate.',
-        preco: 16.00,
-        imagem: 'bolo_cenoura.jpg'
+        nome: 'Paçoca',
+        descricao: 'Doce de amenduim caseiro.',
+        preco: 3.00,
+        imagem: 'pacoca.webp'
     },
     {
         id: 2,
         categoriaId: 2,
-        nome: 'Brigadeiro',
-        descricao: 'Docinho de chocolate feito com leite condensado, cacau e manteiga.',
-        preco: 3.00,
-        imagem: 'brigadeiro.jpg'
+        nome: 'Bolo de Milho',
+        descricao: 'Bolo de Milho cremoso a fatia',
+        preco: 7.50,
+        imagem: 'bolomilho.webp'
     }
 ];
 

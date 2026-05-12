@@ -9,7 +9,7 @@ app.use(cors());
 app.use(express.json());
 app.use(logger);
 app.get('/', (req, res) => {
-    res.json({ mensagem: '🍰 Bem-vindo à API da doceria! (Aula 6)' });
+    res.json({ mensagem: '🪁 Bem-vindo à API da Festa Junina! (Aula 6)' });
 });
 
 const rotasCategorias = require('./routes/categorias');
@@ -22,7 +22,7 @@ app.use('/api/pedidos', rotasPedidos);
 app.use((req, res, next) => {
     res.status(404).json({
         sucesso: false,
-        mensagem: `Rota '${req.url}' não encontrada na API da doceria.`
+        mensagem: `Rota '${req.url}' não encontrada na API da Festa Junina.`
     });
 });
 
